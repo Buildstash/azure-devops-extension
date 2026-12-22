@@ -37,7 +37,7 @@
       "uri": "https://buildstash.com"
     },
     "learn": {
-      "uri": "https://support.buildstash.com/docs/integrations/azure-devops-pipelines"
+      "uri": "https://docs.buildstash.com/integrations/ci/azure-devops-pipelines"
     },
     "support": {
       "uri": "https://support.buildstash.com"
